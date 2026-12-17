@@ -1,377 +1,384 @@
 {
- "gerado_em": "2026-12-11T02:52:28.834682+00:00",
- "gerado_legivel": "10/12/2026 23:53",
+ "gerado_em": "2026-12-17T16:02:22.150506+00:00",
+ "gerado_legivel": "17/12/2026 13:03",
  "paises": [
-  "US",
-  "MX",
-  "PT"
+  "GB",
+  "ES",
+  "AU"
  ],
  "sementes": {
   "en": [
-   "driving tips nobody tells you",
-   "car features you didn't know",
-   "car hacks that actually work"
+   "why is my car making this noise",
+   "first car buying tips",
+   "car cleaning tips"
   ],
   "es": [
-   "funciones del auto que no conocías",
-   "revisar el auto antes de viajar",
-   "ruidos del auto"
+   "consejos para conducir principiantes",
+   "mantenimiento del auto tú mismo",
+   "errores al manejar"
   ],
   "pt": [
-   "funções escondidas do carro",
-   "revisão antes de viajar",
-   "dicas condução principiantes"
+   "manutenção do carro",
+   "erros ao conduzir",
+   "luzes do painel"
   ]
  },
  "duvidas": [
   {
-   "texto": "o carro esta esquentando",
-   "pontos": 3.5,
-   "fontes": [
-    "YouTube"
-   ],
-   "oferta": {
-    "videos": 10,
-    "melhor_views": 3368715
-   },
-   "brecha": false
-  },
-  {
-   "texto": "o que fazer quando o carro tem recall pendente",
-   "pontos": 3.2,
-   "fontes": [
-    "Google"
-   ],
-   "oferta": {
-    "videos": 10,
-    "melhor_views": 87458
-   },
-   "brecha": false
-  },
-  {
-   "texto": "o que acontece quando o carro perde a força",
-   "pontos": 3.1,
-   "fontes": [
-    "YouTube"
-   ],
-   "oferta": {
-    "videos": 10,
-    "melhor_views": 2782366
-   },
-   "brecha": false
-  },
-  {
-   "texto": "como saber se o carro da hot wheels é original",
-   "pontos": 2.9,
-   "fontes": [
-    "Google"
-   ],
-   "oferta": {
-    "videos": 10,
-    "melhor_views": 12149557
-   },
-   "brecha": false
-  },
-  {
-   "texto": "o que significa a luz amarela no painel do carro",
-   "pontos": 2.8,
+   "texto": "é normal o carro baixar um pouco de água",
+   "pontos": 39.4,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 1317614
+    "melhor_views": 602091
    },
    "brecha": false
   },
   {
-   "texto": "como saber se o carro foi de locadora",
-   "pontos": 2.8,
+   "texto": "é normal o carro baixar óleo",
+   "pontos": 26.1,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 2840077
+    "melhor_views": 1515051
    },
    "brecha": false
   },
   {
-   "texto": "como saber se o carro foi apreendido",
-   "pontos": 2.8,
+   "texto": "posso andar com o carro sem água",
+   "pontos": 21.6,
+   "fontes": [
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 10,
+    "melhor_views": 675873
+   },
+   "brecha": false
+  },
+  {
+   "texto": "porque o carro estanca",
+   "pontos": 18.3,
+   "fontes": [
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 8,
+    "melhor_views": 488247
+   },
+   "brecha": false
+  },
+  {
+   "texto": "como saber se o carro tem leilão ou sinistro",
+   "pontos": 13.7,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 943298
+    "melhor_views": 212221
    },
    "brecha": false
   },
   {
-   "texto": "como saber se o carro já foi transferido para o meu nome",
-   "pontos": 2.8,
+   "texto": "o que fazer quando o carro não reconhece a chave",
+   "pontos": 12.2,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
-    "videos": 7,
-    "melhor_views": 167589
-   },
-   "brecha": false
-  },
-  {
-   "texto": "o que fazer quando o carro nao injeta gasolina",
-   "pontos": 2.8,
-   "fontes": [
-    "Google"
-   ],
-   "oferta": {
     "videos": 10,
-    "melhor_views": 1382850
+    "melhor_views": 865706
    },
    "brecha": false
   },
   {
-   "texto": "o que fazer quando o rádio do carro não quer ligar",
-   "pontos": 2.8,
+   "texto": "o que fazer quando o carro fica muito tempo parado",
+   "pontos": 12.1,
    "fontes": [
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 1171318
+    "melhor_views": 1114167
    },
    "brecha": false
   },
   {
-   "texto": "qual a diferença entre umbanda e candomblé",
-   "pontos": 2.7,
+   "texto": "o que fazer quando o carro não quer ligar",
+   "pontos": 11.8,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 10,
+    "melhor_views": 4759541
+   },
+   "brecha": false
+  },
+  {
+   "texto": "o que fazer quando o carro não reconhece o combustível",
+   "pontos": 11.6,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 10,
+    "melhor_views": 113288
+   },
+   "brecha": false
+  },
+  {
+   "texto": "o que fazer quando o carro ferve",
+   "pontos": 11.4,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 10,
+    "melhor_views": 1097514
+   },
+   "brecha": false
+  },
+  {
+   "texto": "como saber se o carro foi batido",
+   "pontos": 11.4,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "vale a pena carro de repasse",
-   "pontos": 2.7,
+   "texto": "como saber se o carro tem rastreador",
+   "pontos": 10.3,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "vale a pena carro a diesel",
-   "pontos": 2.7,
+   "texto": "o que pode fazer o carro falhar",
+   "pontos": 10.2,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "é normal o carro fumaçar de manhã",
+   "pontos": 10.0,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "o que pode fazer o carro esquentar",
+   "pontos": 9.5,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "como saber se o carro bateu o motor",
+   "pontos": 9.2,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro ainda esta financiado",
-   "pontos": 2.7,
+   "texto": "é normal o carro fumaçar no tempo frio",
+   "pontos": 9.1,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "como saber se o carro tem sinistro",
+   "pontos": 8.6,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro tem gasolina sem marcador",
-   "pontos": 2.7,
-   "fontes": [
-    "Google"
-   ]
-  },
-  {
-   "texto": "como saber se o carro tem localizador",
-   "pontos": 2.7,
+   "texto": "o que fazer quando o carro está queimando óleo",
+   "pontos": 8.2,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro é 1.0 ou 1.6",
-   "pontos": 2.7,
+   "texto": "o que fazer quando o carro fica sem bateria",
+   "pontos": 8.1,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro precisa de alinhamento",
-   "pontos": 2.7,
+   "texto": "como saber se o carro tem multa",
+   "pontos": 8.0,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro está com ar no sistema",
-   "pontos": 2.6,
+   "texto": "é normal o carro sai água pelo escapamento",
+   "pontos": 8.0,
    "fontes": [
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro esta vazando oleo",
-   "pontos": 2.6,
-   "fontes": [
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "como saber se o carro tem comunicação de venda",
-   "pontos": 2.6,
+   "texto": "o que fazer quando o carro automático não quer ligar",
+   "pontos": 7.7,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "é normal o carro fumaçar na chuva",
-   "pontos": 2.6,
-   "fontes": [
-    "Google"
-   ]
-  },
-  {
-   "texto": "como economizar tokens no claude",
-   "pontos": 2.5,
+   "texto": "como saber se o carro esta com busca e apreensão",
+   "pontos": 7.6,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro tem massa",
-   "pontos": 2.5,
-   "fontes": [
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "como saber se um carro tem passagem por leilão",
-   "pontos": 2.5,
+   "texto": "o que fazer quando o carro esquenta",
+   "pontos": 7.3,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "por que o carro acende a luz da injeção eletrônica",
-   "pontos": 2.5,
+   "texto": "porque o carro perde a força",
+   "pontos": 7.2,
    "fontes": [
-    "Google"
+    "YouTube"
    ]
   },
   {
-   "texto": "o que fazer quando o carro atola",
-   "pontos": 2.5,
+   "texto": "o que fazer quando o carro não dá partida",
+   "pontos": 7.2,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "é normal o carro automático voltar na subida",
-   "pontos": 2.5,
-   "fontes": [
-    "Google"
-   ]
-  },
-  {
-   "texto": "é normal o carro passar de 90 graus",
-   "pontos": 2.5,
-   "fontes": [
-    "Google"
-   ]
-  },
-  {
-   "texto": "carro fazendo barulho de assobio",
-   "pontos": 2.4,
+   "texto": "o que fazer quando o carro descarrega a bateria",
+   "pontos": 7.1,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro ja foi de locadora",
-   "pontos": 2.4,
+   "texto": "é normal o relê do carro esquentar",
+   "pontos": 7.1,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro tem recall",
-   "pontos": 2.4,
+   "texto": "como saber se o carro queimou a junta do cabeçote",
+   "pontos": 7.0,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "primeira vez dirigindo moto",
-   "pontos": 2.4,
+   "texto": "o que fazer quando o carro não quer pegar",
+   "pontos": 6.9,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "como saber se o carro é de leilão",
+   "pontos": 6.8,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "é normal o carro vazar um pouquinho de óleo",
-   "pontos": 2.4,
-   "fontes": [
-    "Google"
-   ]
-  },
-  {
-   "texto": "como saber se o carro é blindado",
-   "pontos": 2.3,
+   "texto": "como saber se o carro tem passagem por leilão",
+   "pontos": 6.7,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro esta com rastreador",
-   "pontos": 2.3,
+   "texto": "como saber se o carro fundiu o motor",
+   "pontos": 6.7,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "o que fazer quando o carro está acelerado",
-   "pontos": 2.2,
+   "texto": "como saber se o carro cabe na vaga",
+   "pontos": 6.6,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "o que significa a luz epc no painel do polo",
-   "pontos": 2.0,
+   "texto": "o que fazer quando o carro morre",
+   "pontos": 6.6,
    "fontes": [
+    "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "o que significa a luz epc no painel do carro",
-   "pontos": 2.0,
+   "texto": "como saber se o carro tem busca e apreensão",
+   "pontos": 6.4,
    "fontes": [
-    "Google"
+    "Google",
+    "YouTube"
    ]
   },
   {
-   "texto": "qual a diferença entre o charme e o funk",
-   "pontos": 2.0,
+   "texto": "o que fazer quando o carro acelera sozinho",
+   "pontos": 6.2,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "o que fazer quando o vidro do carro não quer subir",
+   "pontos": 6.1,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "o que fazer quando o carro não pega por causa do frio",
+   "pontos": 6.0,
    "fontes": [
     "YouTube"
    ]
@@ -380,809 +387,830 @@
  "la_fora": {
   "semana": [
    {
-    "id": "p6089Y_9T74",
-    "titulo": "El método viral con burletes de goma para reducir el ruido exterior y el polvo en tu auto",
-    "canal": "Camiones A Fondo",
-    "views": 169922,
-    "idade": 2.2029957717824074,
-    "vpd": 77132.24064089733,
-    "inscritos": 268000,
-    "outlier": 0.6340373134328359,
-    "duracao": 29,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=p6089Y_9T74",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "mes",
-     "semana"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "Z6t0LtjMWBE",
-    "titulo": "9 Ruidos de tu auto antes de una falla Seria.  #cartips #automobile #carrepair #mecanica",
-    "canal": "Serinaut Motors ",
-    "views": 199963,
-    "idade": 6.106884660671296,
-    "vpd": 32743.863870194524,
-    "inscritos": 34100,
-    "outlier": 5.864017595307918,
-    "duracao": 168,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=Z6t0LtjMWBE",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "mes",
-     "semana"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "UDA2-nwQp5A",
-    "titulo": "What does this car noise mean?",
-    "canal": "Fredo on TV",
-    "views": 133780,
-    "idade": 7.286039753263888,
-    "vpd": 18361.14055513783,
+    "id": "25cUQ6TxYxo",
+    "titulo": "trucos de limpieza para el coche #videoviral",
+    "canal": "trucos sencillos 🏡",
+    "views": 983947,
+    "idade": 2.893948501226852,
+    "vpd": 340001.55828027637,
     "inscritos": 2080000,
-    "outlier": 0.06431730769230769,
-    "duracao": 26,
+    "outlier": 0.4730514423076923,
+    "duracao": 130,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=UDA2-nwQp5A",
+    "url": "https://www.youtube.com/watch?v=25cUQ6TxYxo",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes",
+     "semana"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "aBSs29FjUhI",
+    "titulo": "You can't rush when washing your car, flowers will bloom, and roads will be clear. #shorts",
+    "canal": "Rakib Tech Reviews",
+    "views": 197894,
+    "idade": 1.0,
+    "vpd": 197894.0,
+    "inscritos": 93200,
+    "outlier": 2.1233261802575107,
+    "duracao": 12,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=aBSs29FjUhI",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes",
+     "semana"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "VExRP61YBiA",
+    "titulo": "😅🔥🔥✅ FOLLOW FOR MORE VIDEO. #mecanica #dicas #manutencao #moto #carros #netshowcar",
+    "canal": "NetShowCar",
+    "views": 569884,
+    "idade": 4.001610538263889,
+    "vpd": 142413.6593380839,
+    "inscritos": 24100,
+    "outlier": 23.646639004149378,
+    "duracao": 10,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=VExRP61YBiA",
+    "paises": [
+     "ES"
+    ],
+    "janelas": [
+     "mes",
+     "semana"
+    ],
+    "sementes": [
+     "mantenimiento del auto tú mismo"
+    ]
+   },
+   {
+    "id": "iDblzNyTWDo",
+    "titulo": "The Endless Loop of Buying a Car in India",
+    "canal": "Ronak Observe",
+    "views": 242597,
+    "idade": 6.077142945671297,
+    "vpd": 39919.580988760514,
+    "inscritos": 60700,
+    "outlier": 3.99665568369028,
+    "duracao": 82,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=iDblzNyTWDo",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes",
+     "semana"
+    ],
+    "sementes": [
+     "first car buying tips"
+    ]
+   },
+   {
+    "id": "UYq4eV8j77M",
+    "titulo": "Driving Test Tips That Help Beginners Pass Fast #learndriving",
+    "canal": "Carzein",
+    "views": 41093,
+    "idade": 1.1164253530787038,
+    "vpd": 36807.6556902619,
+    "inscritos": 151000,
+    "outlier": 0.27213907284768213,
+    "duracao": 14,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=UYq4eV8j77M",
+    "paises": [
+     "ES"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "consejos para conducir principiantes"
+    ]
+   },
+   {
+    "id": "7c-basJ2NM4",
+    "titulo": "3 Things You Should Never Do At A Dealership When Buying A Car…",
+    "canal": "GregGotCars",
+    "views": 34071,
+    "idade": 1.0,
+    "vpd": 34071.0,
+    "inscritos": 81500,
+    "outlier": 0.4180490797546012,
+    "duracao": 133,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=7c-basJ2NM4",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "first car buying tips"
+    ]
+   },
+   {
+    "id": "OStbz1i7PPM",
+    "titulo": "STOP! Don't Buy Your First Car Before Watching This! 😱",
+    "canal": "Bike Se K10",
+    "views": 63340,
+    "idade": 2.1767262790046296,
+    "vpd": 29098.743655065362,
+    "inscritos": 3820,
+    "outlier": 16.581151832460733,
+    "duracao": 701,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=OStbz1i7PPM",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "first car buying tips"
+    ]
+   },
+   {
+    "id": "PLblnUuHy80",
+    "titulo": "Why Pay Mechanics When You Can Fix These Yourself?#cars #cartok #carreview #carrepair #cartips",
+    "canal": "Carmoonic",
+    "views": 43334,
+    "idade": 1.9839253530787038,
+    "vpd": 21842.55568524957,
+    "inscritos": 27900,
+    "outlier": 1.553189964157706,
+    "duracao": 103,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=PLblnUuHy80",
+    "paises": [
+     "ES"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "mantenimiento del auto tú mismo"
+    ]
+   },
+   {
+    "id": "IuuL6LDBC80",
+    "titulo": "Is your car really clean?",
+    "canal": "MotorOctane Garage",
+    "views": 159829,
+    "idade": 7.334793408634259,
+    "vpd": 21790.525117156667,
+    "inscritos": 249000,
+    "outlier": 0.6418835341365462,
+    "duracao": 59,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=IuuL6LDBC80",
+    "paises": [
+     "AU",
+     "GB"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "ruidos del auto"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "VKg8-CUmgZw",
-    "titulo": "La tapa de gasolina de tu automóvil esconde funciones que seguramente desconocías",
-    "canal": "@Andres alzate ",
-    "views": 67183,
-    "idade": 4.113435586597222,
-    "vpd": 16332.576160643403,
-    "inscritos": 1640000,
-    "outlier": 0.040965243902439025,
-    "duracao": 121,
+    "id": "2oBWxibqD5c",
+    "titulo": "Por qué no lo supe antes #cleaning #tips #car #viralvideo",
+    "canal": "Maria Motherhood ",
+    "views": 54276,
+    "idade": 2.930175353078704,
+    "vpd": 18523.12351988518,
+    "inscritos": 30400,
+    "outlier": 1.7853947368421053,
+    "duracao": 61,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=VKg8-CUmgZw",
+    "url": "https://www.youtube.com/watch?v=2oBWxibqD5c",
     "paises": [
-     "US"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "car features you didn't know"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "C5jrLM31xn0",
-    "titulo": "Por esta razon hace ruido la banda de un carro#livinglife⛵️ #mechanic",
-    "canal": "livinglife0345",
-    "views": 48501,
-    "idade": 7.939095308819445,
-    "vpd": 6109.134367756088,
-    "inscritos": 2460,
-    "outlier": 19.715853658536584,
-    "duracao": 181,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=C5jrLM31xn0",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "f2r9Po-zdY0",
-    "titulo": "Do you know the hidden features of cars?#tips #car #carsoftiktok",
-    "canal": "carknowledge_",
-    "views": 9987,
-    "idade": 1.707474938449074,
-    "vpd": 5848.98775092497,
-    "inscritos": 12200,
-    "outlier": 0.8186065573770491,
-    "duracao": 55,
+    "id": "qNi88MuzquY",
+    "titulo": "11 Car Sensors You Should Clean to Keep Your Engine Running Smoothly! #cartips #carmaintenance",
+    "canal": "AutoFix Daily",
+    "views": 80208,
+    "idade": 4.778983223449074,
+    "vpd": 16783.486413269417,
+    "inscritos": 59900,
+    "outlier": 1.3390317195325543,
+    "duracao": 39,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=f2r9Po-zdY0",
+    "url": "https://www.youtube.com/watch?v=qNi88MuzquY",
     "paises": [
-     "PT"
+     "AU",
+     "GB"
     ],
     "janelas": [
-     "mes",
      "semana"
     ],
     "sementes": [
-     "funções escondidas do carro"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "bDMVr4wI_Bw",
-    "titulo": "⚙️ Diagnosing Manual Transmission Gearbox Noises",
-    "canal": "Mecanique Mokhtar Tunsie تعلم مع مختار",
-    "views": 6609,
-    "idade": 1.387787438449074,
-    "vpd": 4762.256680595054,
-    "inscritos": 138000,
-    "outlier": 0.04789130434782609,
-    "duracao": 11,
+    "id": "YFsmnmqCzyE",
+    "titulo": "The Ultimate Car Scratch Hack!",
+    "canal": "Daily Craft Lab",
+    "views": 87805,
+    "idade": 5.8428605382638885,
+    "vpd": 15027.741878311173,
+    "inscritos": 67600,
+    "outlier": 1.2988905325443787,
+    "duracao": 20,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=bDMVr4wI_Bw",
+    "url": "https://www.youtube.com/watch?v=YFsmnmqCzyE",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "xEqs-OcQ4BU",
-    "titulo": "Esses truques SECRETOS para carros são desconhecidos por 99% dos motoristas (SEGREDOS DE OFICINA)",
-    "canal": "BÚSSOLA DA 4 RODAS",
-    "views": 16389,
-    "idade": 4.232567531041666,
-    "vpd": 3872.117781890782,
-    "inscritos": 10400,
-    "outlier": 1.5758653846153847,
-    "duracao": 1724,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=xEqs-OcQ4BU",
-    "paises": [
-     "PT"
-    ],
-    "janelas": [
-     "semana"
-    ],
-    "sementes": [
-     "funções escondidas do carro"
-    ]
-   },
-   {
-    "id": "XaeewgAOKBE",
-    "titulo": "Genius Car Hacks and Tricks That Actually Work! #diy #simple #car #hacks",
-    "canal": "Beamish Tips",
-    "views": 8942,
-    "idade": 2.411224938449074,
-    "vpd": 3708.4885185998414,
-    "inscritos": 21000,
-    "outlier": 0.4258095238095238,
-    "duracao": 179,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=XaeewgAOKBE",
-    "paises": [
-     "US"
-    ],
-    "janelas": [
-     "mes",
-     "semana"
-    ],
-    "sementes": [
-     "car hacks that actually work"
-    ]
-   },
-   {
-    "id": "5_ZO6GkMdis",
-    "titulo": "El secreto para eliminar los ruidos del compartimento del motor #autos #mecanica #carros #",
-    "canal": "Leia Kovacek",
-    "views": 24534,
-    "idade": 6.971479568078704,
-    "vpd": 3519.1955682316398,
-    "inscritos": 114,
-    "outlier": 24.534,
-    "duracao": 28,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=5_ZO6GkMdis",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "mes",
-     "semana"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "rZHpDojYyiM",
-    "titulo": "Kya lagta hai ye day night car sun visor work karta hai ? #carhacks #shorts #autosbyvinod",
-    "canal": "vinod saini",
-    "views": 6745,
-    "idade": 2.614824475486111,
-    "vpd": 2579.523047621032,
-    "inscritos": 13400,
-    "outlier": 0.5033582089552239,
-    "duracao": 105,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=rZHpDojYyiM",
-    "paises": [
-     "US"
-    ],
-    "janelas": [
-     "semana"
-    ],
-    "sementes": [
-     "car hacks that actually work"
-    ]
-   },
-   {
-    "id": "x-jVlTs8sDQ",
-    "titulo": "3 sonidos de tu carro que nunca debes ignorar",
-    "canal": "Trucos y Tips de Mecánica",
-    "views": 6388,
-    "idade": 5.519535123634259,
-    "vpd": 1157.3438445290503,
-    "inscritos": 52,
-    "outlier": 6.388,
-    "duracao": 41,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=x-jVlTs8sDQ",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "semana"
-    ],
-    "sementes": [
-     "ruidos del auto"
+     "car cleaning tips"
     ]
    }
   ],
   "mes": [
    {
-    "id": "riwJq1b602c",
-    "titulo": "Your car has been hiding these features from you 🚗 #viral #fyp #car #features #hiddenfeatures",
-    "canal": "Shayma Damore",
-    "views": 6784326,
-    "idade": 24.034836049560187,
-    "vpd": 282270.5337373893,
-    "inscritos": 8220,
-    "outlier": 825.343795620438,
-    "duracao": 125,
+    "id": "WsOCvmWvOtc",
+    "titulo": "Clean This Small Sensor to Keep Your Car AC Cooling Properly! 🚗❄️",
+    "canal": "China Auto Moteur",
+    "views": 4793005,
+    "idade": 26.890580445671297,
+    "vpd": 178241.03907625217,
+    "inscritos": 115000,
+    "outlier": 41.678304347826085,
+    "duracao": 61,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=riwJq1b602c",
+    "url": "https://www.youtube.com/watch?v=WsOCvmWvOtc",
     "paises": [
-     "US"
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "4sNx5dZRbrU",
+    "titulo": "A Cleaner Car, A Better Ride! #CarEssentials #AutoCare #CleaningTips #UsefulGadgets#shorts #viral",
+    "canal": "GizmoPop",
+    "views": 2284237,
+    "idade": 23.292906834560185,
+    "vpd": 98065.77668575176,
+    "inscritos": 6030,
+    "outlier": 378.8121061359867,
+    "duracao": 15,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=4sNx5dZRbrU",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "s_KY-HPhkyY",
+    "titulo": "Piezas del carro que puedes limpiar tú mismo y ahorrarte plata 🧽 #Shorts",
+    "canal": "Máquinas que Inspiran",
+    "views": 1306277,
+    "idade": 14.605545723449074,
+    "vpd": 89437.05526201488,
+    "inscritos": 35000,
+    "outlier": 37.3222,
+    "duracao": 103,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=s_KY-HPhkyY",
+    "paises": [
+     "ES"
     ],
     "janelas": [
      "ano",
      "mes"
     ],
     "sementes": [
-     "car features you didn't know"
+     "mantenimiento del auto tú mismo"
     ]
    },
    {
-    "id": "wO_5sfk0rhk",
-    "titulo": "🚗 ¡3 Funciones Ocultas de Tu Coche Que Seguramente No Conocías!",
-    "canal": "CuriousVew",
-    "views": 626060,
-    "idade": 18.30717401252315,
-    "vpd": 34197.522761936896,
-    "inscritos": 22600,
-    "outlier": 27.701769911504424,
-    "duracao": 28,
+    "id": "NPY6UbF1ZJc",
+    "titulo": "5 Amazing Car Maintenance Tricks Every Driver Should Know! 🚗",
+    "canal": "China Auto Moteur",
+    "views": 2632308,
+    "idade": 23.072166093819444,
+    "vpd": 114090.19808959943,
+    "inscritos": 115000,
+    "outlier": 22.889634782608695,
+    "duracao": 111,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=wO_5sfk0rhk",
+    "url": "https://www.youtube.com/watch?v=NPY6UbF1ZJc",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "CYAbnuaoe50",
+    "titulo": "Professional Car Repair Techniques and Garage Tricks! #diy #car #fixes #tricks",
+    "canal": "Beamish Tips",
+    "views": 654821,
+    "idade": 11.584666093819445,
+    "vpd": 56524.80569546624,
+    "inscritos": 22400,
+    "outlier": 29.233080357142857,
+    "duracao": 178,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=CYAbnuaoe50",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "lz69JdDySu4",
+    "titulo": "Seriously DISGUSTING Car Cleaning With Vonixx 🤢 #detailing #cleaning #satisfying #shorts",
+    "canal": "Apex Detailing",
+    "views": 214777,
+    "idade": 8.761425353078705,
+    "vpd": 24513.933674562304,
+    "inscritos": 3900,
+    "outlier": 55.07102564102564,
+    "duracao": 22,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=lz69JdDySu4",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "zrZrxpVdPqw",
+    "titulo": "Qué sensores del auto puedes limpiar y cuál nunca debes tocar",
+    "canal": "Evins tv",
+    "views": 668246,
+    "idade": 13.273080445671297,
+    "vpd": 50345.96171817317,
+    "inscritos": 49900,
+    "outlier": 13.391703406813628,
+    "duracao": 61,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=zrZrxpVdPqw",
+    "paises": [
+     "ES"
     ],
     "janelas": [
      "ano",
      "mes"
     ],
     "sementes": [
-     "funciones del auto que no conocías"
+     "mantenimiento del auto tú mismo"
     ]
    },
    {
-    "id": "0uAodXyUhaM",
-    "titulo": "5 funciones secretas de la tapa de gasolina que no conocías 🚗⛽ #shorts",
-    "canal": "MALM",
-    "views": 4253671,
-    "idade": 15.973724938449076,
-    "vpd": 266291.7394903507,
-    "inscritos": 1320000,
-    "outlier": 3.2224780303030305,
-    "duracao": 154,
+    "id": "0LYYi-Y6i7U",
+    "titulo": "🚗 When Can I Change Lanes? | Beginner Driving Tips (Side Mirror View Explained)",
+    "canal": "Global Driving Academy",
+    "views": 263831,
+    "idade": 29.076714704930556,
+    "vpd": 9073.617933709065,
+    "inscritos": 13900,
+    "outlier": 18.980647482014387,
+    "duracao": 21,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=0uAodXyUhaM",
+    "url": "https://www.youtube.com/watch?v=0LYYi-Y6i7U",
     "paises": [
-     "MX"
+     "ES"
     ],
     "janelas": [
-     "ano",
      "mes"
     ],
     "sementes": [
-     "funciones del auto que no conocías"
+     "consejos para conducir principiantes"
     ]
    },
    {
-    "id": "1NOpYOGfnRc",
-    "titulo": "Estas Funciones SECRETAS de Tu Auto Solo las Conoce el 1% de los Conductores (ÚSALAS YA)",
-    "canal": "PuroTorque",
-    "views": 685541,
-    "idade": 26.449176327337963,
-    "vpd": 25919.181433692604,
-    "inscritos": 86000,
-    "outlier": 7.971406976744186,
-    "duracao": 1671,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=1NOpYOGfnRc",
-    "paises": [
-     "PT"
-    ],
-    "janelas": [
-     "ano",
-     "mes"
-    ],
-    "sementes": [
-     "funções escondidas do carro"
-    ]
-   },
-   {
-    "id": "Pqez43Xgs2g",
-    "titulo": "Este cliente tenía un fuerte ruido en su motor y resulto ser por un bajo nivel de aceite.",
-    "canal": "Edwin Ortiz Mecánico Automotriz ",
-    "views": 45139,
-    "idade": 15.622046697708335,
-    "vpd": 2889.4421373494956,
-    "inscritos": 1880,
-    "outlier": 24.010106382978723,
-    "duracao": 169,
+    "id": "uyreWTZ2Ngo",
+    "titulo": "Car Tricks and Clever Ideas for Easier Maintenance and Repairs! #clever #useful #car #tricks",
+    "canal": "Beamish",
+    "views": 9030246,
+    "idade": 22.87664526048611,
+    "vpd": 394736.46145125886,
+    "inscritos": 2860000,
+    "outlier": 3.157428671328671,
+    "duracao": 179,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=Pqez43Xgs2g",
+    "url": "https://www.youtube.com/watch?v=uyreWTZ2Ngo",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "ruidos del auto"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "8OoogjlZf_U",
-    "titulo": "Funções escondidas do seu carro 🚗 #carro #dicas",
-    "canal": "Vinicius Godoy",
-    "views": 794264,
-    "idade": 9.536294382893518,
-    "vpd": 83288.53620802372,
-    "inscritos": 220000,
-    "outlier": 3.610290909090909,
-    "duracao": 38,
+    "id": "wqbpVwHCMpo",
+    "titulo": "Stop Cleaning Your Car With a Cloth! Try This ₹600 Gadget",
+    "canal": "Sreta Jha",
+    "views": 614132,
+    "idade": 13.93133276048611,
+    "vpd": 44082.78881557423,
+    "inscritos": 66000,
+    "outlier": 9.305030303030303,
+    "duracao": 32,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=8OoogjlZf_U",
+    "url": "https://www.youtube.com/watch?v=wqbpVwHCMpo",
     "paises": [
-     "PT"
+     "AU",
+     "GB"
     ],
     "janelas": [
-     "ano",
      "mes"
     ],
     "sementes": [
-     "funções escondidas do carro"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "DrOj0wEg0Fc",
-    "titulo": "This car hack is actually GENIUS 🤯 Why didn’t I think of this sooner? #lifehacks #carhacks #shorts",
-    "canal": "Katy | Mom Hacks & Finds",
-    "views": 33378,
-    "idade": 15.072880031041668,
-    "vpd": 2214.440765882835,
-    "inscritos": 12000,
-    "outlier": 2.7815,
-    "duracao": 9,
+    "id": "yIQrKixk4KI",
+    "titulo": "EMERGENCY STOP🛑! Will He Pass His Driving Test?😳 | Tips for Learners Drivers🚨 #usa #uk #shorts",
+    "canal": "Drive rumour",
+    "views": 30725,
+    "idade": 14.20067303826389,
+    "vpd": 2163.6298446708197,
+    "inscritos": 1020,
+    "outlier": 30.122549019607842,
+    "duracao": 91,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=DrOj0wEg0Fc",
+    "url": "https://www.youtube.com/watch?v=yIQrKixk4KI",
     "paises": [
-     "US"
+     "ES"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "car hacks that actually work"
+     "consejos para conducir principiantes"
     ]
    },
    {
-    "id": "PBJm0scxj4U",
-    "titulo": "17 Brilliant Car Hacks Almost No One Knows",
-    "canal": "CarCraft",
-    "views": 98331,
-    "idade": 20.588412438449076,
-    "vpd": 4776.036049111092,
-    "inscritos": 110000,
-    "outlier": 0.8939181818181818,
-    "duracao": 1242,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=PBJm0scxj4U",
-    "paises": [
-     "US"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "car hacks that actually work"
-    ]
-   },
-   {
-    "id": "cL5RI0doEQU",
-    "titulo": "Si tu auto hace ESTE RUIDO al acelerar... ¡Peligro Inminente! 🚨",
-    "canal": "Tips De Mecanica",
-    "views": 59422,
-    "idade": 28.28419947548611,
-    "vpd": 2100.890288639811,
-    "inscritos": 124000,
-    "outlier": 0.47920967741935483,
-    "duracao": 137,
+    "id": "JUnEHRG5X3g",
+    "titulo": "Ranking What Sound Does Your Car Make?",
+    "canal": "Blazeman",
+    "views": 1980969,
+    "idade": 22.16450405678241,
+    "vpd": 89375.74217429048,
+    "inscritos": 696000,
+    "outlier": 2.8462198275862067,
+    "duracao": 26,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=cL5RI0doEQU",
+    "url": "https://www.youtube.com/watch?v=JUnEHRG5X3g",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "WvXkW4lea5o",
-    "titulo": "Ruidos extraños en el motor: ¡No los ignores! ⚠️ #mantenimiento #taller #shorts",
-    "canal": "Miami Auto Parts Depot LLC",
-    "views": 42138,
-    "idade": 18.36967401252315,
-    "vpd": 2293.889372847514,
-    "inscritos": 81800,
-    "outlier": 0.5151344743276284,
-    "duracao": 35,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=WvXkW4lea5o",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "l3EZGTOAFR4",
-    "titulo": "Estas FUNÇÕES SECRETAS da chave do carro são DESCONHECIDAS por 99% dos motoristas (USE AGORA)",
-    "canal": "BÚSSOLA DA 4 RODAS",
-    "views": 5160,
-    "idade": 25.31445410511574,
-    "vpd": 203.83611586383083,
-    "inscritos": 10400,
-    "outlier": 0.49615384615384617,
-    "duracao": 1685,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=l3EZGTOAFR4",
-    "paises": [
-     "PT"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "funções escondidas do carro"
-    ]
-   },
-   {
-    "id": "Ya_9mpYjHac",
-    "titulo": "EP. 1557// Trailblazer Para Viagem! Troca Correia Dentada, Freios, Amortecedores KYB! Perguntas!",
-    "canal": "Águia 4x4 Auto Mecânica NETÃO /// B.D.A. 4x4 ",
-    "views": 35590,
-    "idade": 26.66101660511574,
-    "vpd": 1334.9078366790768,
-    "inscritos": 213000,
-    "outlier": 0.16708920187793427,
-    "duracao": 5226,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=Ya_9mpYjHac",
-    "paises": [
-     "PT"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "revisão antes de viajar"
+     "why is my car making this noise"
     ]
    }
   ],
   "ano": [
    {
-    "id": "1psAQSA3BoQ",
-    "titulo": "Do you know about these hidden car features? #automobile #car #america  #cars",
-    "canal": "GarageBella",
-    "views": 26142437,
-    "idade": 148.50627123474538,
-    "vpd": 176035.91271022073,
-    "inscritos": 300000,
-    "outlier": 87.14145666666667,
-    "duracao": 25,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=1psAQSA3BoQ",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "funciones del auto que no conocías"
-    ]
-   },
-   {
-    "id": "rfxwiyPUVdI",
-    "titulo": "FUNÇÕES DO SEU CARRO INCRÍVELMENTE ALEATÓRIAS!!!#shorts",
-    "canal": "Gahh Shoow",
-    "views": 5946064,
-    "idade": 207.37341243844907,
-    "vpd": 28673.222522028293,
-    "inscritos": 5660000,
-    "outlier": 1.0505413427561838,
-    "duracao": 61,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=rfxwiyPUVdI",
-    "paises": [
-     "PT"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "funções escondidas do carro"
-    ]
-   },
-   {
-    "id": "tkbhuiLUodw",
-    "titulo": "17 “Illegal” Tricks That Instantly Make Your Car Run Better",
-    "canal": "Car Care Garage",
-    "views": 1909761,
-    "idade": 211.40098188289352,
-    "vpd": 9033.832213030686,
-    "inscritos": 98300,
-    "outlier": 19.427884028484232,
-    "duracao": 1668,
+    "id": "pvqwkdOPGS0",
+    "titulo": "Surprising My Daughter With Her FIRST CAR",
+    "canal": "Jordan Matter",
+    "views": 21854333,
+    "idade": 215.08490914937502,
+    "vpd": 101607.93282257805,
+    "inscritos": 38900000,
+    "outlier": 0.5618080462724936,
+    "duracao": 1772,
     "short": false,
-    "url": "https://www.youtube.com/watch?v=tkbhuiLUodw",
+    "url": "https://www.youtube.com/watch?v=pvqwkdOPGS0",
     "paises": [
-     "US"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "car hacks that actually work"
+     "first car buying tips"
     ]
    },
    {
-    "id": "uz1o6Fnryvs",
-    "titulo": "Silenciador e Amortecedor de Porta de Carro: Fim do Barulho ao Fechar!",
-    "canal": "Aqui agora é ofertas ",
-    "views": 1699046,
-    "idade": 93.61439623474537,
-    "vpd": 18149.409367972745,
-    "inscritos": 45200,
-    "outlier": 37.589513274336284,
-    "duracao": 65,
+    "id": "Y9FUyJEDWO0",
+    "titulo": "Car Cleaning Hack 💦🚘  #shorts  #viral  #trending",
+    "canal": "The Saini Ala ",
+    "views": 16527701,
+    "idade": 143.50783739011572,
+    "vpd": 115169.32664151739,
+    "inscritos": 1200000,
+    "outlier": 13.773084166666667,
+    "duracao": 60,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=uz1o6Fnryvs",
+    "url": "https://www.youtube.com/watch?v=Y9FUyJEDWO0",
     "paises": [
-     "MX"
+     "AU"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "ruidos del auto"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "KUm6FvKbN40",
-    "titulo": "COMO ATIVAR FUNÇÕES SECRETAS DO SEU CARRO!! #carros #mecanica",
-    "canal": "André Sparck",
-    "views": 1355515,
-    "idade": 39.431826790300924,
-    "vpd": 34376.16540589535,
-    "inscritos": 35100,
-    "outlier": 38.61866096866097,
-    "duracao": 77,
+    "id": "mBG0KEQFkEo",
+    "titulo": "This Car Wash Uses ZERO Buckets of Water! 😱🚗💧",
+    "canal": "Vision AJ",
+    "views": 10820598,
+    "idade": 70.17882118641204,
+    "vpd": 154186.0894365532,
+    "inscritos": 34400,
+    "outlier": 314.55226744186047,
+    "duracao": 44,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=KUm6FvKbN40",
+    "url": "https://www.youtube.com/watch?v=mBG0KEQFkEo",
     "paises": [
-     "PT"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "funções escondidas do carro"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "_EmTetknUkM",
-    "titulo": "¿Escuchas este RUIDO RARO en tu llanta? 😱 (Balero Dañado) #shorts",
-    "canal": "Mecánica Tips & Trucos",
-    "views": 1240606,
-    "idade": 104.32792632733798,
-    "vpd": 11891.408596654077,
-    "inscritos": 476000,
-    "outlier": 2.6063151260504203,
-    "duracao": 89,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=_EmTetknUkM",
-    "paises": [
-     "MX"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "ruidos del auto"
-    ]
-   },
-   {
-    "id": "4ub1-ov8gOs",
-    "titulo": "This Guy Uses Crazy Car Hacks That Actually Work #shortvideo",
-    "canal": "Motiv8 Info",
-    "views": 1197237,
-    "idade": 313.41055364215276,
-    "vpd": 3820.0277115332447,
-    "inscritos": 8470,
-    "outlier": 141.35029515938606,
-    "duracao": 18,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=4ub1-ov8gOs",
-    "paises": [
-     "US"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "car hacks that actually work"
-    ]
-   },
-   {
-    "id": "eZwkKA42ILI",
-    "titulo": "17 Hidden Car Tricks You Probably Don’t Know (Pro Tips)",
-    "canal": "CarCraft",
-    "views": 1192154,
-    "idade": 309.57355132733795,
-    "vpd": 3850.9555964599704,
-    "inscritos": 110000,
-    "outlier": 10.837763636363636,
-    "duracao": 1302,
+    "id": "AdmfvOgIJhs",
+    "titulo": "What Actually Cleans Your Engine? (I Tested Everything)",
+    "canal": "Budget Mechanic",
+    "views": 5035481,
+    "idade": 149.23047627900462,
+    "vpd": 33742.980157655955,
+    "inscritos": 705000,
+    "outlier": 7.142526241134751,
+    "duracao": 939,
     "short": false,
-    "url": "https://www.youtube.com/watch?v=eZwkKA42ILI",
+    "url": "https://www.youtube.com/watch?v=AdmfvOgIJhs",
     "paises": [
-     "US"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "car features you didn't know"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "_8IbqSchL3o",
-    "titulo": "This SECRET Car Features Is Only Known by 1% of Drivers (USE THEM NOW)",
-    "canal": "All Car Talk",
-    "views": 1169604,
-    "idade": 250.32784530881943,
-    "vpd": 4672.288848078832,
-    "inscritos": 196000,
-    "outlier": 5.967367346938776,
-    "duracao": 1348,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=_8IbqSchL3o",
-    "paises": [
-     "US"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "car features you didn't know"
-    ]
-   },
-   {
-    "id": "IpdXquNG3bk",
-    "titulo": "99% of drivers don’t know these car features!",
-    "canal": "Driver Crush",
-    "views": 1166461,
-    "idade": 140.63848188289353,
-    "vpd": 8294.038618614253,
-    "inscritos": 1570000,
-    "outlier": 0.7429687898089172,
-    "duracao": 29,
+    "id": "pGV7ujaQxFA",
+    "titulo": "You Buy Your First Car…",
+    "canal": "Pierre Dalati",
+    "views": 3355118,
+    "idade": 18.897455445671298,
+    "vpd": 177543.37400851143,
+    "inscritos": 3260000,
+    "outlier": 1.029177300613497,
+    "duracao": 50,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=IpdXquNG3bk",
+    "url": "https://www.youtube.com/watch?v=pGV7ujaQxFA",
     "paises": [
-     "US"
+     "AU",
+     "GB"
     ],
     "janelas": [
-     "ano"
+     "ano",
+     "mes"
     ],
     "sementes": [
-     "car features you didn't know"
+     "first car buying tips"
     ]
    },
    {
-    "id": "HEb7O4xWoeY",
-    "titulo": "3 Ruidos del MOTOR que significan PELIGRO! #MecánicaAutomotriz",
-    "canal": "El Sueco",
-    "views": 1113111,
-    "idade": 197.2141994754861,
-    "vpd": 5644.172696288842,
-    "inscritos": 47100,
-    "outlier": 23.632929936305732,
-    "duracao": 78,
+    "id": "3HFn-yfH7Sg",
+    "titulo": "Super Cleaning Your Windshield! 🧼 #cars24",
+    "canal": "Cars24",
+    "views": 3294136,
+    "idade": 219.01887905678242,
+    "vpd": 15040.420324432254,
+    "inscritos": 1010000,
+    "outlier": 3.261520792079208,
+    "duracao": 165,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=HEb7O4xWoeY",
+    "url": "https://www.youtube.com/watch?v=3HFn-yfH7Sg",
     "paises": [
-     "MX"
+     "AU",
+     "GB"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "ruidos del auto"
+     "car cleaning tips"
     ]
    },
    {
-    "id": "HS5R0g3VrSY",
-    "titulo": "21 HIDDEN Car Features NO ONE Knows About (#1 Could Save Your Life)",
-    "canal": "Otto Fischer",
-    "views": 917445,
-    "idade": 68.33919947548611,
-    "vpd": 13424.871918921084,
-    "inscritos": 8170,
-    "outlier": 112.29436964504283,
-    "duracao": 1992,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=HS5R0g3VrSY",
+    "id": "7wARfs0lAJ4",
+    "titulo": "Cleaning these 5 areas before the rainy season can protect your car from water damage！",
+    "canal": "Driver Ms.May001",
+    "views": 2431190,
+    "idade": 143.17603183456018,
+    "vpd": 16980.42590542835,
+    "inscritos": 2750000,
+    "outlier": 0.8840690909090909,
+    "duracao": 45,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=7wARfs0lAJ4",
     "paises": [
-     "US"
+     "GB"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "car features you didn't know"
+     "car cleaning tips"
+    ]
+   },
+   {
+    "id": "tauTYEHIMFk",
+    "titulo": "The Salary Rule Every Car Buyer Should Know! #salaryrule #car #monthlyincome",
+    "canal": "CA Meher Kaur",
+    "views": 1893613,
+    "idade": 79.42055729752315,
+    "vpd": 23842.85711955153,
+    "inscritos": 6220,
+    "outlier": 304.43938906752413,
+    "duracao": 23,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=tauTYEHIMFk",
+    "paises": [
+     "AU"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "first car buying tips"
+    ]
+   },
+   {
+    "id": "rIi3YI0zmNI",
+    "titulo": "Never Finance A Car This Way (2027)",
+    "canal": "Humphrey Yang",
+    "views": 1304762,
+    "idade": 223.91761748270835,
+    "vpd": 5826.973396145384,
+    "inscritos": 2100000,
+    "outlier": 0.6213152380952381,
+    "duracao": 641,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=rIi3YI0zmNI",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "first car buying tips"
+    ]
+   },
+   {
+    "id": "RbLbkasYtCc",
+    "titulo": "Cars Making WEIRD Noises",
+    "canal": "cartricks",
+    "views": 1247976,
+    "idade": 316.8172355382639,
+    "vpd": 3939.1038744458538,
+    "inscritos": 461000,
+    "outlier": 2.707106290672451,
+    "duracao": 34,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=RbLbkasYtCc",
+    "paises": [
+     "AU"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "why is my car making this noise"
+    ]
+   },
+   {
+    "id": "LCZW2NiUDGg",
+    "titulo": "3 Métodos para Estacionar en Reversa: Guía Paso a Paso 🚗",
+    "canal": "Daniel Fabian Ramirez",
+    "views": 1189801,
+    "idade": 141.1210665567824,
+    "vpd": 8431.065814835405,
+    "inscritos": 598000,
+    "outlier": 1.989633779264214,
+    "duracao": 125,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=LCZW2NiUDGg",
+    "paises": [
+     "ES"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "consejos para conducir principiantes"
+    ]
+   },
+   {
+    "id": "oPoWt8sol2E",
+    "titulo": "The ACTUAL Best First Cars...",
+    "canal": "gassy",
+    "views": 1166555,
+    "idade": 235.96051100122688,
+    "vpd": 4943.856898131292,
+    "inscritos": 288000,
+    "outlier": 4.050538194444444,
+    "duracao": 891,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=oPoWt8sol2E",
+    "paises": [
+     "AU",
+     "GB"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "first car buying tips"
     ]
    }
   ]
@@ -1207,7 +1235,7 @@
    "fim": "2026-12-31",
    "evento": "Natal, Ano Novo e férias",
    "ideias": "viagem longa, checklist, cansaço, lei seca, IPVA chegando",
-   "ja_comecou": false
+   "ja_comecou": true
   },
   {
    "inicio": "2027-01-01",
@@ -1232,5 +1260,144 @@
   }
  ],
  "avisos": {},
- "duvidas_fora": []
+ "duvidas_fora": [
+  {
+   "id": "us:how do i know if my car battery is dead",
+   "pais": "EUA",
+   "texto": "how do i know if my car battery is dead",
+   "pontos": 3.9
+  },
+  {
+   "id": "us:should i warm up my car",
+   "pais": "EUA",
+   "texto": "should i warm up my car",
+   "pontos": 3.9
+  },
+  {
+   "id": "us:why does my car shake when i brake",
+   "pais": "EUA",
+   "texto": "why does my car shake when i brake",
+   "pontos": 3.8
+  },
+  {
+   "id": "us:why does my car smell like gas",
+   "pais": "EUA",
+   "texto": "why does my car smell like gas",
+   "pontos": 3.8
+  },
+  {
+   "id": "us:why does my car smell like rotten eggs",
+   "pais": "EUA",
+   "texto": "why does my car smell like rotten eggs",
+   "pontos": 3.7
+  },
+  {
+   "id": "us:how often should i change my oil",
+   "pais": "EUA",
+   "texto": "how often should i change my oil",
+   "pontos": 3.7
+  },
+  {
+   "id": "us:what does it mean when your car says engine power reduced",
+   "pais": "EUA",
+   "texto": "what does it mean when your car says engine power reduced",
+   "pontos": 3.6
+  },
+  {
+   "id": "us:why does my car shake when i accelerate",
+   "pais": "EUA",
+   "texto": "why does my car shake when i accelerate",
+   "pontos": 3.4
+  },
+  {
+   "id": "us:what does it mean when your car smells like rotten eggs",
+   "pais": "EUA",
+   "texto": "what does it mean when your car smells like rotten eggs",
+   "pontos": 3.2
+  },
+  {
+   "id": "us:why does my car battery keep dying",
+   "pais": "EUA",
+   "texto": "why does my car battery keep dying",
+   "pontos": 3.0
+  },
+  {
+   "id": "us:what does it mean when your car overheats",
+   "pais": "EUA",
+   "texto": "what does it mean when your car overheats",
+   "pontos": 2.7
+  },
+  {
+   "id": "us:why does my car shake when i drive",
+   "pais": "EUA",
+   "texto": "why does my car shake when i drive",
+   "pontos": 2.6
+  },
+  {
+   "id": "us:why does my car squeak when i turn",
+   "pais": "EUA",
+   "texto": "why does my car squeak when i turn",
+   "pontos": 2.5
+  },
+  {
+   "id": "mx:cada cuanto se cambia el aceite de una moto",
+   "pais": "México",
+   "texto": "cada cuánto se cambia el aceite de una moto",
+   "pontos": 3.9
+  },
+  {
+   "id": "mx:se puede manejar con un solo ojo",
+   "pais": "México",
+   "texto": "se puede manejar con un solo ojo",
+   "pontos": 3.8
+  },
+  {
+   "id": "mx:que pasa si mi carro se queda sin aceite",
+   "pais": "México",
+   "texto": "qué pasa si mi carro se queda sin aceite",
+   "pontos": 3.7
+  },
+  {
+   "id": "mx:por que mi carro no prende",
+   "pais": "México",
+   "texto": "por qué mi carro no prende",
+   "pontos": 3.6
+  },
+  {
+   "id": "mx:por que mi carro no da marcha",
+   "pais": "México",
+   "texto": "por qué mi carro no da marcha",
+   "pontos": 3.5
+  },
+  {
+   "id": "mx:por que mi auto gasta mucha gasolina",
+   "pais": "México",
+   "texto": "por qué mi auto gasta mucha gasolina",
+   "pontos": 3.5
+  },
+  {
+   "id": "mx:por que mi auto no enciende",
+   "pais": "México",
+   "texto": "por qué mi auto no enciende",
+   "pontos": 3.5
+  },
+  {
+   "id": "mx:como saber si mi carro tiene un corto",
+   "pais": "México",
+   "texto": "cómo saber si mi carro tiene un corto",
+   "pontos": 3.3
+  },
+  {
+   "id": "mx:se puede manejar con el freno de mano puesto",
+   "pais": "México",
+   "texto": "se puede manejar con el freno de mano puesto",
+   "pontos": 3.1
+  },
+  {
+   "id": "mx:por que mi carro gasta mucha gasolina",
+   "pais": "México",
+   "texto": "por qué mi carro gasta mucha gasolina",
+   "pontos": 2.9
+  }
+ ]
 }
