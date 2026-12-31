@@ -1,64 +1,64 @@
 {
- "gerado_em": "2026-12-24T16:49:49.545137+00:00",
- "gerado_legivel": "24/12/2026 13:50",
+ "gerado_em": "2026-12-31T17:29:11.063913+00:00",
+ "gerado_legivel": "31/12/2026 14:30",
  "paises": [
-  "IN",
-  "AR",
-  "CA"
+  "CO",
+  "CL",
+  "US"
  ],
  "sementes": {
   "en": [
-   "car tips for beginners",
-   "new driver mistakes",
-   "car maintenance you can do yourself"
+   "things your car is trying to tell you",
+   "car myths busted",
+   "how to check your car before a trip"
   ],
   "es": [
-   "luces del tablero significado",
-   "mitos de autos",
-   "trucos para el auto"
+   "funciones del auto que no conocías",
+   "revisar el auto antes de viajar",
+   "ruidos del auto"
   ],
   "pt": [
-   "mitos dos carros",
-   "truques para o carro",
-   "funções escondidas do carro"
+   "revisão antes de viajar",
+   "dicas condução principiantes",
+   "manutenção do carro"
   ]
  },
  "duvidas": [
   {
    "texto": "é normal o carro baixar um pouco de água",
-   "pontos": 37.5,
+   "pontos": 39.3,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 221103
+    "melhor_views": 766130
    },
    "brecha": false
   },
   {
    "texto": "é normal o carro baixar óleo",
-   "pontos": 25.6,
+   "pontos": 27.5,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 1515743
+    "melhor_views": 1519232
    },
    "brecha": false
   },
   {
    "texto": "posso andar com o carro sem água",
-   "pontos": 21.5,
+   "pontos": 27.4,
    "fontes": [
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 4667411
+    "melhor_views": 5183622
    },
    "brecha": false
   },
@@ -71,20 +71,33 @@
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 213716
+    "melhor_views": 215000
    },
    "brecha": false
   },
   {
-   "texto": "o que fazer quando o carro não reconhece a chave",
-   "pontos": 12.3,
+   "texto": "o que fazer quando o carro fica muito tempo parado",
+   "pontos": 13.0,
    "fontes": [
     "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 883463
+    "melhor_views": 1175811
+   },
+   "brecha": false
+  },
+  {
+   "texto": "o que fazer quando o carro não reconhece a chave",
+   "pontos": 12.4,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ],
+   "oferta": {
+    "videos": 10,
+    "melhor_views": 902959
    },
    "brecha": false
   },
@@ -97,7 +110,7 @@
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 4759806
+    "melhor_views": 4760099
    },
    "brecha": false
   },
@@ -110,19 +123,20 @@
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 116041
+    "melhor_views": 119468
    },
    "brecha": false
   },
   {
-   "texto": "o que fazer quando o carro fica muito tempo parado",
-   "pontos": 10.5,
+   "texto": "como saber se o carro foi batido",
+   "pontos": 10.8,
    "fontes": [
+    "Google",
     "YouTube"
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 1114253
+    "melhor_views": 2912183
    },
    "brecha": false
   },
@@ -135,7 +149,7 @@
    ],
    "oferta": {
     "videos": 10,
-    "melhor_views": 1709549
+    "melhor_views": 1710988
    },
    "brecha": false
   },
@@ -144,46 +158,11 @@
    "pontos": 10.2,
    "fontes": [
     "YouTube"
-   ],
-   "oferta": {
-    "videos": 10,
-    "melhor_views": 3131729
-   },
-   "brecha": false
-  },
-  {
-   "texto": "é normal o carro fumaçar de manhã",
-   "pontos": 10.0,
-   "fontes": [
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "como saber se o carro foi batido",
-   "pontos": 9.7,
-   "fontes": [
-    "Google",
-    "YouTube"
    ]
   },
   {
    "texto": "o que fazer quando o carro ferve",
    "pontos": 9.5,
-   "fontes": [
-    "Google",
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "o que pode fazer o carro esquentar",
-   "pontos": 9.5,
-   "fontes": [
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "o que fazer quando o carro automático não quer ligar",
-   "pontos": 9.4,
    "fontes": [
     "Google",
     "YouTube"
@@ -198,15 +177,23 @@
    ]
   },
   {
-   "texto": "é normal o carro fumaçar no tempo frio",
-   "pontos": 9.1,
+   "texto": "o que fazer quando o carro automático não quer ligar",
+   "pontos": 9.3,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "o que fazer quando o carro não pega por causa do frio",
+   "pontos": 8.9,
    "fontes": [
     "YouTube"
    ]
   },
   {
    "texto": "o que fazer quando o carro está queimando óleo",
-   "pontos": 8.5,
+   "pontos": 8.6,
    "fontes": [
     "Google",
     "YouTube"
@@ -214,6 +201,14 @@
   },
   {
    "texto": "como saber se o carro tem sinistro",
+   "pontos": 8.5,
+   "fontes": [
+    "Google",
+    "YouTube"
+   ]
+  },
+  {
+   "texto": "o que fazer quando o carro não dá partida",
    "pontos": 8.4,
    "fontes": [
     "Google",
@@ -229,24 +224,31 @@
    ]
   },
   {
+   "texto": "o que pode fazer o carro esquentar",
+   "pontos": 8.2,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
    "texto": "como saber se o carro fundiu o motor",
-   "pontos": 8.1,
+   "pontos": 8.2,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "o que fazer quando o carro não dá partida",
-   "pontos": 8.1,
+   "texto": "o que fazer quando o carro morre",
+   "pontos": 7.7,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "é normal o carro sai água pelo escapamento",
-   "pontos": 8.0,
+   "texto": "é normal o carro fumaçar de manhã",
+   "pontos": 7.7,
    "fontes": [
     "YouTube"
    ]
@@ -260,14 +262,7 @@
    ]
   },
   {
-   "texto": "o que fazer quando o carro não pega por causa do frio",
-   "pontos": 7.5,
-   "fontes": [
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "porque o carro perde a força",
+   "texto": "é normal o carro fumaçar no tempo frio",
    "pontos": 7.1,
    "fontes": [
     "YouTube"
@@ -305,18 +300,24 @@
    ]
   },
   {
+   "texto": "porque o carro perde a força",
+   "pontos": 6.9,
+   "fontes": [
+    "YouTube"
+   ]
+  },
+  {
    "texto": "como saber se o carro esta no meu nome",
-   "pontos": 7.0,
+   "pontos": 6.9,
    "fontes": [
     "Google",
     "YouTube"
    ]
   },
   {
-   "texto": "como saber se o carro tem passagem por leilão",
+   "texto": "é normal o carro sai água pelo escapamento",
    "pontos": 6.8,
    "fontes": [
-    "Google",
     "YouTube"
    ]
   },
@@ -329,7 +330,7 @@
    ]
   },
   {
-   "texto": "o que fazer quando o carro morre",
+   "texto": "como saber se o carro tem passagem por leilão",
    "pontos": 6.7,
    "fontes": [
     "Google",
@@ -345,8 +346,8 @@
    ]
   },
   {
-   "texto": "como saber se o carro é de leilão",
-   "pontos": 6.6,
+   "texto": "o que fazer quando o carro esquenta",
+   "pontos": 6.4,
    "fontes": [
     "Google",
     "YouTube"
@@ -354,15 +355,7 @@
   },
   {
    "texto": "como saber se o carro tem busca e apreensão",
-   "pontos": 6.6,
-   "fontes": [
-    "Google",
-    "YouTube"
-   ]
-  },
-  {
-   "texto": "é normal o carro baixa água",
-   "pontos": 6.3,
+   "pontos": 6.4,
    "fontes": [
     "Google",
     "YouTube"
@@ -377,6 +370,13 @@
    ]
   },
   {
+   "texto": "é normal o carro andar com freio de mão puxado",
+   "pontos": 6.3,
+   "fontes": [
+    "Google"
+   ]
+  },
+  {
    "texto": "o que fazer quando o carro acelera sozinho",
    "pontos": 6.2,
    "fontes": [
@@ -388,20 +388,43 @@
  "la_fora": {
   "semana": [
    {
-    "id": "jBjdoeff6sA",
-    "titulo": "Driver’s Mistake Totaled His Bike 😳@ethanyork3037",
-    "canal": "ClashBiker",
-    "views": 7716175,
-    "idade": 6.109705383530093,
-    "vpd": 1262937.3293187688,
-    "inscritos": 79900,
-    "outlier": 96.57290362953692,
-    "duracao": 26,
+    "id": "MYK4tyWxtE0",
+    "titulo": "A Strange Noise Is Coming from My Car’s Air Vent 😱",
+    "canal": "Vikister Global",
+    "views": 367094,
+    "idade": 2.7898271286226852,
+    "vpd": 131583.06342129208,
+    "inscritos": 68800,
+    "outlier": 5.335668604651163,
+    "duracao": 42,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=jBjdoeff6sA",
+    "url": "https://www.youtube.com/watch?v=MYK4tyWxtE0",
     "paises": [
-     "CA",
-     "IN"
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "mes",
+     "semana"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "8RS3XFIKgLQ",
+    "titulo": "Trip Ku Ready Ah? Check These 7 Things In Your Car First",
+    "canal": "Brainy",
+    "views": 60448,
+    "idade": 1.0,
+    "vpd": 60448.0,
+    "inscritos": 4420,
+    "outlier": 13.67601809954751,
+    "duracao": 74,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=8RS3XFIKgLQ",
+    "paises": [
+     "US"
     ],
     "janelas": [
      "ano",
@@ -409,47 +432,46 @@
      "semana"
     ],
     "sementes": [
-     "new driver mistakes"
+     "how to check your car before a trip"
     ]
    },
    {
-    "id": "jkDtZIbaqwc",
-    "titulo": "😱 ESPACIOS EN TU AUTO QUE NO SABÍAS PARA QUÉ SON #trucos #carros",
-    "canal": "AIRIZU MOTORS",
-    "views": 1285653,
-    "idade": 6.742494735381944,
-    "vpd": 190679.12552506741,
-    "inscritos": 307000,
-    "outlier": 4.1877947882736155,
-    "duracao": 26,
+    "id": "kDhtl2W8o6w",
+    "titulo": "¿Suspensión nueva y sigue el ruido? Mira qué era 👀 #JeepPatriot #mecanica #puebla",
+    "canal": "G77 MECANICO",
+    "views": 51731,
+    "idade": 3.8548965730671294,
+    "vpd": 13419.555886771946,
+    "inscritos": 518,
+    "outlier": 51.731,
+    "duracao": 34,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=jkDtZIbaqwc",
+    "url": "https://www.youtube.com/watch?v=kDhtl2W8o6w",
     "paises": [
-     "AR"
+     "CL"
     ],
     "janelas": [
      "mes",
      "semana"
     ],
     "sementes": [
-     "trucos para el auto"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "7vZQjUw1I70",
-    "titulo": "How Can You Fix 7 Common Car Problems Yourself? #carsoftiktok #cartok #carreview #carrepair #cartips",
-    "canal": "Carmoonic",
-    "views": 496493,
-    "idade": 2.962726216863426,
-    "vpd": 167579.77742730017,
-    "inscritos": 41400,
-    "outlier": 11.992584541062802,
-    "duracao": 119,
+    "id": "aA-zWfH6Qcs",
+    "titulo": "Your car is trying to tell you something... 🧐 #car #shorts #automobile",
+    "canal": "Cutaway",
+    "views": 30582,
+    "idade": 2.871678980474537,
+    "vpd": 10649.519047197404,
+    "inscritos": 4070,
+    "outlier": 7.514004914004914,
+    "duracao": 16,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=7vZQjUw1I70",
+    "url": "https://www.youtube.com/watch?v=aA-zWfH6Qcs",
     "paises": [
-     "CA",
-     "IN"
+     "US"
     ],
     "janelas": [
      "ano",
@@ -457,760 +479,719 @@
      "semana"
     ],
     "sementes": [
-     "car maintenance you can do yourself"
+     "things your car is trying to tell you"
     ]
    },
    {
-    "id": "j8RLcd2rmaA",
-    "titulo": "6 Car Maintenance Tricks That Can Save You Thousands of Dollars! 🚗",
-    "canal": "China Auto Moteur",
-    "views": 598161,
-    "idade": 5.042367420567129,
-    "vpd": 118627.01586563939,
-    "inscritos": 133000,
-    "outlier": 4.497451127819549,
-    "duracao": 109,
+    "id": "7zn-MsvlLKA",
+    "titulo": "Que revisar si el auto hace ruido en curvas #mechanic #mecanica #tips #motor #automotriz",
+    "canal": "Electronica TV",
+    "views": 13646,
+    "idade": 2.936713702696759,
+    "vpd": 4646.690614569951,
+    "inscritos": 216000,
+    "outlier": 0.06317592592592593,
+    "duracao": 29,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=j8RLcd2rmaA",
+    "url": "https://www.youtube.com/watch?v=7zn-MsvlLKA",
     "paises": [
-     "AR",
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "ano",
-     "mes",
-     "semana"
-    ],
-    "sementes": [
-     "car maintenance you can do yourself",
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "Le7OAfR0wbk",
-    "titulo": "Truco para mear en el coche 😱🚗 #shorts",
-    "canal": "Cosas de la vida",
-    "views": 699121,
-    "idade": 6.034578068715278,
-    "vpd": 115852.5073400597,
-    "inscritos": 36000,
-    "outlier": 19.42002777777778,
-    "duracao": 78,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=Le7OAfR0wbk",
-    "paises": [
-     "AR"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "trucos para el auto"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "p_xw16ZoD_U",
-    "titulo": "¿Dejaste las llaves dentro del auto? Ábrelo sin cerrajero con este truco",
-    "canal": "Tips De Mecanica",
-    "views": 696333,
-    "idade": 6.548316494641204,
-    "vpd": 106337.71299384232,
-    "inscritos": 151000,
-    "outlier": 4.611476821192053,
-    "duracao": 76,
+    "id": "Ao3HUDG2QDo",
+    "titulo": "E20 Petrol Myth Busted: 2.84 Crore Cars Tested (FY 25-26 Data)",
+    "canal": "Pingaksh Renewables",
+    "views": 16673,
+    "idade": 5.01225768417824,
+    "vpd": 3326.4450973121784,
+    "inscritos": 324,
+    "outlier": 16.673,
+    "duracao": 31,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=p_xw16ZoD_U",
+    "url": "https://www.youtube.com/watch?v=Ao3HUDG2QDo",
     "paises": [
-     "AR"
+     "US"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "trucos para el auto"
+     "car myths busted"
     ]
    },
    {
-    "id": "R0-d4udkqM0",
-    "titulo": "7 trucos para vehículos que te pueden sacar de apuros",
-    "canal": "Robinson Galindo",
-    "views": 178432,
-    "idade": 5.076094272418981,
-    "vpd": 35151.435419454756,
-    "inscritos": 44100,
-    "outlier": 4.046077097505669,
-    "duracao": 67,
+    "id": "Yf-zBm9Di7M",
+    "titulo": "4 ruidos del carro y que revisar  #automobile #taller #mechanic #mecanicaadomicilio",
+    "canal": "AutoRadarX",
+    "views": 5027,
+    "idade": 2.0657067582523148,
+    "vpd": 2433.549670066955,
+    "inscritos": 4010,
+    "outlier": 1.2536159600997505,
+    "duracao": 124,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=R0-d4udkqM0",
+    "url": "https://www.youtube.com/watch?v=Yf-zBm9Di7M",
     "paises": [
-     "AR"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "trucos para el auto"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "Ge2q9sR84R8",
-    "titulo": "🚗 T-Junction La Eppadi Drive Panna Koodathu?",
-    "canal": "Ashok Driving school",
-    "views": 161757,
-    "idade": 4.703918346493055,
-    "vpd": 34387.714259665205,
-    "inscritos": 11700,
-    "outlier": 13.825384615384616,
-    "duracao": 92,
+    "id": "T6DqDnXu4_U",
+    "titulo": "Que significa cada ruido de tu auto 🚙✅ #mechanic #motor #mecanica #ruido #tips",
+    "canal": "Electronica TV",
+    "views": 8815,
+    "idade": 3.8951974989930553,
+    "vpd": 2263.043145380628,
+    "inscritos": 216000,
+    "outlier": 0.040810185185185185,
+    "duracao": 32,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=Ge2q9sR84R8",
+    "url": "https://www.youtube.com/watch?v=T6DqDnXu4_U",
     "paises": [
-     "CA",
-     "IN"
+     "CL",
+     "CO"
     ],
     "janelas": [
-     "mes",
      "semana"
     ],
     "sementes": [
-     "new driver mistakes"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "_JeVLWbzA28",
-    "titulo": "How to build a genuinely enjoyable performance car on a budget",
-    "canal": "Auto Uncovered",
-    "views": 38411,
-    "idade": 1.4743581613078702,
-    "vpd": 26052.692627906952,
-    "inscritos": 20300,
-    "outlier": 1.892167487684729,
-    "duracao": 2847,
+    "id": "25hvslsETE8",
+    "titulo": "🚖⚙️ Ruidos al conducir: posibles causas 💪🏻🤔 #mecanica #automotriz #conduccion #mechanic #auto",
+    "canal": "Electronica TV",
+    "views": 9357,
+    "idade": 5.936922036030093,
+    "vpd": 1576.0692060994031,
+    "inscritos": 216000,
+    "outlier": 0.043319444444444445,
+    "duracao": 29,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=25hvslsETE8",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "Wii9k2Xc2FA",
+    "titulo": "Como identificar un ruido en un carro#livinglife⛵️ #mechaniclife",
+    "canal": "⛵LivingLife Mx",
+    "views": 6356,
+    "idade": 4.617072498993055,
+    "vpd": 1376.6298886114937,
+    "inscritos": 5720,
+    "outlier": 1.1111888111888113,
+    "duracao": 168,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=Wii9k2Xc2FA",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "semana"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "9KAgE9-jW2I",
+    "titulo": "How Well Do You Know Your Car?",
+    "canal": "The Tiny Flaw",
+    "views": 6104,
+    "idade": 5.878044721215278,
+    "vpd": 1038.440551152868,
+    "inscritos": 288,
+    "outlier": 6.104,
+    "duracao": 224,
     "short": false,
-    "url": "https://www.youtube.com/watch?v=_JeVLWbzA28",
+    "url": "https://www.youtube.com/watch?v=9KAgE9-jW2I",
     "paises": [
-     "AR"
+     "US"
     ],
     "janelas": [
      "semana"
     ],
     "sementes": [
-     "mitos de autos"
-    ]
-   },
-   {
-    "id": "5-hHXkzP5AI",
-    "titulo": "How to Drive a Manual Car! Step-by-Step Guide for Beginners 🚗⚙️ManualCar #DrivingTips #LearnToDrive",
-    "canal": "Auto Sathi",
-    "views": 187842,
-    "idade": 7.510226216863426,
-    "vpd": 25011.496934435938,
-    "inscritos": 1110,
-    "outlier": 169.22702702702702,
-    "duracao": 23,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=5-hHXkzP5AI",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "car tips for beginners"
-    ]
-   },
-   {
-    "id": "qmvkwoJUd7c",
-    "titulo": "clutch control on a hill Big mistake ❌ #uphilldriving #clutchcontrol #shorts #youtubeshorts",
-    "canal": "DK HP blogs",
-    "views": 106741,
-    "idade": 4.555017883530092,
-    "vpd": 23433.716997237523,
-    "inscritos": 184000,
-    "outlier": 0.5801141304347827,
-    "duracao": 26,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=qmvkwoJUd7c",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "semana"
-    ],
-    "sementes": [
-     "car tips for beginners"
-    ]
-   },
-   {
-    "id": "O0TSX9l8llU",
-    "titulo": "5 Beginner Driving Tips Nobody Tells You | Easy Car Driving Tips for Beginners | #amdriving #shorts",
-    "canal": "A M Driving",
-    "views": 48463,
-    "idade": 2.2220201983449077,
-    "vpd": 21810.332793598416,
-    "inscritos": 330000,
-    "outlier": 0.14685757575757577,
-    "duracao": 59,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=O0TSX9l8llU",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "semana"
-    ],
-    "sementes": [
-     "car tips for beginners"
+     "things your car is trying to tell you"
     ]
    }
   ],
   "mes": [
    {
-    "id": "ihyvdJPbyAg",
-    "titulo": "Si se prende esta luz roja en tu tablero… casi nadie sabe si DETENERSE🚗",
-    "canal": "Nova Hugo",
-    "views": 1742500,
-    "idade": 20.78449705019676,
-    "vpd": 83836.52468432016,
-    "inscritos": 37600,
-    "outlier": 46.34308510638298,
-    "duracao": 152,
+    "id": "zitWvp2aLoU",
+    "titulo": "¡Se quejó del ruido de un auto de carreras en plena expo de autos! 😭",
+    "canal": "Pulso de Vida",
+    "views": 1320898,
+    "idade": 8.617512313807872,
+    "vpd": 153280.66289891113,
+    "inscritos": 1420,
+    "outlier": 930.2098591549296,
+    "duracao": 15,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=ihyvdJPbyAg",
+    "url": "https://www.youtube.com/watch?v=zitWvp2aLoU",
     "paises": [
-     "AR"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "ano",
      "mes"
     ],
     "sementes": [
-     "luces del tablero significado"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "lZbha030Nvo",
-    "titulo": "How to Drive Automatic like a PRO🙌 #shorts #viralvideo #trending #car #automobile #driver #fortuner",
-    "canal": "UnderTheHood",
-    "views": 1184102,
-    "idade": 28.180434550196757,
-    "vpd": 42018.585550581316,
-    "inscritos": 12700,
-    "outlier": 93.2363779527559,
-    "duracao": 158,
+    "id": "UvBuHT3Yv9w",
+    "titulo": "Ranking Cars Musical Exhaust Sounds! 🎶🔥 #cars #exhaust",
+    "canal": "Artos Hub",
+    "views": 798666,
+    "idade": 12.69716509158565,
+    "vpd": 62901.12747524029,
+    "inscritos": 19800,
+    "outlier": 40.336666666666666,
+    "duracao": 31,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=lZbha030Nvo",
+    "url": "https://www.youtube.com/watch?v=UvBuHT3Yv9w",
     "paises": [
-     "IN"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "car tips for beginners"
-    ]
-   },
-   {
-    "id": "vQP8F7oceiw",
-    "titulo": "¿Dejaste las llaves dentro de tu auto? Truco rápido sin romper el vidrio 🚗🔑",
-    "canal": "Tips De Mecanica",
-    "views": 2075655,
-    "idade": 13.969994735381945,
-    "vpd": 148579.51196953337,
-    "inscritos": 151000,
-    "outlier": 13.746059602649007,
-    "duracao": 68,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=vQP8F7oceiw",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "M8iXLmGFPRY",
-    "titulo": "How to Safely Join the Main Road | Avoid These Dangerous Driving Mistakes",
-    "canal": "Easy Drive skills",
-    "views": 156001,
-    "idade": 16.034844272418983,
-    "vpd": 9728.875276221564,
-    "inscritos": 3280,
-    "outlier": 47.56128048780488,
-    "duracao": 20,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=M8iXLmGFPRY",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "new driver mistakes"
-    ]
-   },
-   {
-    "id": "YXfKF0CxNXg",
-    "titulo": "Turning & Curves La Speed Ah Epdi Maintain Pannanum? 🚗🔥 | Beginner Driving Tips",
-    "canal": "Ashok Driving school",
-    "views": 298933,
-    "idade": 20.763385939085648,
-    "vpd": 14397.121976010625,
-    "inscritos": 11700,
-    "outlier": 25.549829059829058,
-    "duracao": 63,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=YXfKF0CxNXg",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "car tips for beginners"
-    ]
-   },
-   {
-    "id": "DrAkgVekgE0",
-    "titulo": "¿Qué significa cada luz del tablero de tu auto? 🚗 #shorts",
-    "canal": "DescifraTodo",
-    "views": 179638,
-    "idade": 13.740064179826389,
-    "vpd": 13074.029178389894,
-    "inscritos": 5750,
-    "outlier": 31.241391304347825,
-    "duracao": 60,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=DrAkgVekgE0",
-    "paises": [
-     "AR"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "ano",
      "mes"
     ],
     "sementes": [
-     "luces del tablero significado"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "tQax8onJJ9I",
-    "titulo": "Simple Driving & Parking Reference Points for Beginners #manualtransmission",
-    "canal": "Info sis ",
-    "views": 402507,
-    "idade": 19.33906880945602,
-    "vpd": 20813.15310296587,
-    "inscritos": 23100,
-    "outlier": 17.424545454545456,
-    "duracao": 36,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=tQax8onJJ9I",
+    "id": "Z_qcQq8NyOA",
+    "titulo": "VAI VIAJAR DE FÉRIAS ? O que a GASOLINA ADITIVADA faz de verdade no motor do seu carro",
+    "canal": "Por Dentro do Motor",
+    "views": 258886,
+    "idade": 23.842118795289352,
+    "vpd": 10858.347037980107,
+    "inscritos": 1420,
+    "outlier": 182.31408450704225,
+    "duracao": 427,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=Z_qcQq8NyOA",
     "paises": [
-     "CA",
-     "IN"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "car tips for beginners"
+     "revisar el auto antes de viajar"
     ]
    },
    {
-    "id": "8Fr-QN9c0ak",
-    "titulo": "esto significan las señales del tablero del auto",
-    "canal": "Ekatom",
-    "views": 1369888,
-    "idade": 16.076140568715278,
-    "vpd": 85212.49202472446,
-    "inscritos": 166000,
-    "outlier": 8.25233734939759,
-    "duracao": 98,
+    "id": "f_OSdz68dfs",
+    "titulo": "Premium Petrol Se Mileage Badhta Hai? 🚗 15 Car Myths Busted",
+    "canal": "Veritold",
+    "views": 238775,
+    "idade": 16.42606555454861,
+    "vpd": 14536.347685150922,
+    "inscritos": 2450,
+    "outlier": 97.45918367346938,
+    "duracao": 154,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=8Fr-QN9c0ak",
+    "url": "https://www.youtube.com/watch?v=f_OSdz68dfs",
     "paises": [
-     "AR"
+     "US"
+    ],
+    "janelas": [
+     "mes"
+    ],
+    "sementes": [
+     "car myths busted"
+    ]
+   },
+   {
+    "id": "BJRctRW_398",
+    "titulo": "12 Things Other Drivers Are Trying to Tell You",
+    "canal": "The Tiny Flaw",
+    "views": 152943,
+    "idade": 8.110672036030094,
+    "vpd": 18857.007079139716,
+    "inscritos": 288,
+    "outlier": 152.943,
+    "duracao": 456,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=BJRctRW_398",
+    "paises": [
+     "US"
     ],
     "janelas": [
      "ano",
      "mes"
     ],
     "sementes": [
-     "luces del tablero significado"
+     "things your car is trying to tell you"
     ]
    },
    {
-    "id": "QO0-dMRH7qk",
-    "titulo": "How to Change Your Oil WITHOUT Ruining Your Engine!",
-    "canal": "Fast and Reliable Mobile Mechanic",
-    "views": 360882,
-    "idade": 15.992552605752316,
-    "vpd": 22565.628445717626,
-    "inscritos": 23000,
-    "outlier": 15.690521739130435,
-    "duracao": 163,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=QO0-dMRH7qk",
+    "id": "EpbS9ORcTGk",
+    "titulo": "Reparar sonido de amortiguadores en un minuto #mecanica",
+    "canal": "Alcides Barahona Electromecánica ",
+    "views": 717163,
+    "idade": 17.54759333232639,
+    "vpd": 40869.59313553464,
+    "inscritos": 143000,
+    "outlier": 5.015125874125874,
+    "duracao": 181,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=EpbS9ORcTGk",
     "paises": [
-     "CA",
-     "IN"
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano",
+     "mes"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "hAaXeDhE72U",
+    "titulo": "😳3 Hidden Car Features You Probably Never Knew About! 🚗✨",
+    "canal": "Sofie",
+    "views": 481783,
+    "idade": 18.68674842491898,
+    "vpd": 25782.067005169138,
+    "inscritos": 186000,
+    "outlier": 2.5902311827956987,
+    "duracao": 14,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=hAaXeDhE72U",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano",
+     "mes"
+    ],
+    "sementes": [
+     "funciones del auto que no conocías"
+    ]
+   },
+   {
+    "id": "cbABRjSKmgM",
+    "titulo": "Como identificar un ruido en un carro#livinglife⛵️ #mechaniclife",
+    "canal": "livinglife0345",
+    "views": 39843,
+    "idade": 11.603206758252316,
+    "vpd": 3433.7921257555167,
+    "inscritos": 5530,
+    "outlier": 7.204882459312839,
+    "duracao": 168,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=cbABRjSKmgM",
+    "paises": [
+     "CL",
+     "CO"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "car maintenance you can do yourself"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "I4NfJEurVto",
-    "titulo": "🚗 U-TURN EDUKKA THERIYUMA? Learn U-Turn Driving Easily!",
-    "canal": "Ashok Driving school",
-    "views": 208750,
-    "idade": 26.26351325390046,
-    "vpd": 7948.289247593257,
-    "inscritos": 11700,
-    "outlier": 17.84188034188034,
-    "duracao": 101,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=I4NfJEurVto",
+    "id": "m4En9GUphYc",
+    "titulo": "45 Things to Know After Buying Your First Car",
+    "canal": "Bemfa",
+    "views": 280914,
+    "idade": 22.12399379528935,
+    "vpd": 12697.255414156385,
+    "inscritos": 144000,
+    "outlier": 1.9507916666666667,
+    "duracao": 1424,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=m4En9GUphYc",
     "paises": [
-     "CA",
-     "IN"
+     "US"
+    ],
+    "janelas": [
+     "ano",
+     "mes"
+    ],
+    "sementes": [
+     "things your car is trying to tell you"
+    ]
+   },
+   {
+    "id": "-IWv7CtTrBg",
+    "titulo": "Your car is trying to tell you something 💀",
+    "canal": "Exhaust Tales",
+    "views": 38855,
+    "idade": 24.17438731380787,
+    "vpd": 1607.2796177054254,
+    "inscritos": 53400,
+    "outlier": 0.727621722846442,
+    "duracao": 66,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=-IWv7CtTrBg",
+    "paises": [
+     "US"
+    ],
+    "janelas": [
+     "ano",
+     "mes"
+    ],
+    "sementes": [
+     "things your car is trying to tell you"
+    ]
+   },
+   {
+    "id": "7JKQwT51jJM",
+    "titulo": "ruidos exteaños al manejar ANTES  d3 viajar revisa Evita quedart3 en carretera",
+    "canal": "Luis Hi Tech Auto Service,  LHTAS",
+    "views": 22372,
+    "idade": 12.943854906400464,
+    "vpd": 1728.387730067765,
+    "inscritos": 65100,
+    "outlier": 0.3436559139784946,
+    "duracao": 2637,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=7JKQwT51jJM",
+    "paises": [
+     "CO"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "car tips for beginners"
+     "ruidos del auto"
     ]
    },
    {
-    "id": "svhYrYQVtKs",
-    "titulo": "Mitos de papá: ¿hay que calentar el carro diez minutos? 🇩🇴 #shorts",
-    "canal": "Pues Resulta Que",
-    "views": 40176,
-    "idade": 16.923177605752315,
-    "vpd": 2374.0222395552873,
-    "inscritos": 320,
-    "outlier": 40.176,
-    "duracao": 77,
+    "id": "MuENv8H6GVI",
+    "titulo": "El carro no arranca ni hace ruido: así lo diagnostica un mecánico #shorts",
+    "canal": "Consejos del Mecánico",
+    "views": 18538,
+    "idade": 12.714560924918983,
+    "vpd": 1458.013383983067,
+    "inscritos": 50500,
+    "outlier": 0.3670891089108911,
+    "duracao": 62,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=svhYrYQVtKs",
+    "url": "https://www.youtube.com/watch?v=MuENv8H6GVI",
     "paises": [
-     "AR"
+     "CO"
     ],
     "janelas": [
      "mes"
     ],
     "sementes": [
-     "mitos de autos"
-    ]
-   },
-   {
-    "id": "_Su7IREftC4",
-    "titulo": "Busy Road-la U-Turn Edukkurathu Eppadi? 😱 | Driving Tips for Beginners",
-    "canal": "Ashok Driving school",
-    "views": 201921,
-    "idade": 17.763721587233796,
-    "vpd": 11367.043724954236,
-    "inscritos": 11700,
-    "outlier": 17.258205128205127,
-    "duracao": 114,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=_Su7IREftC4",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "car tips for beginners"
+     "ruidos del auto"
     ]
    }
   ],
   "ano": [
    {
-    "id": "Ch1guZR19Ms",
-    "titulo": "Replacing car parts yourself can save a lot of maintenance costs",
-    "canal": "Driver Crush",
-    "views": 20570923,
-    "idade": 152.2426451983449,
-    "vpd": 135119.32200862493,
-    "inscritos": 1570000,
-    "outlier": 13.10249872611465,
+    "id": "QcrutlYIHoc",
+    "titulo": "Cómo quitar ruido de banda #mecanica #autos #taller",
+    "canal": "HazeGarage",
+    "views": 1266604,
+    "idade": 364.8532877767708,
+    "vpd": 3471.5433365505255,
+    "inscritos": 852000,
+    "outlier": 1.48662441314554,
+    "duracao": 8,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=QcrutlYIHoc",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "tveHQIzj-A0",
+    "titulo": "3 Ruidos del MOTOR que NO DEBES IGNORAR Parte 3 #MecánicaAutomotriz",
+    "canal": "El Sueco",
+    "views": 901396,
+    "idade": 209.97312573973377,
+    "vpd": 4292.911280071621,
+    "inscritos": 49300,
+    "outlier": 18.283894523326573,
+    "duracao": 132,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=tveHQIzj-A0",
+    "paises": [
+     "CL"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "3xtbEAZgXAY",
+    "titulo": "3 Ruidos del MOTOR que NO DEBES IGNORAR Parte 2 #MecánicaAutomotriz",
+    "canal": "El Sueco",
+    "views": 862149,
+    "idade": 211.79446833232637,
+    "vpd": 4070.6870523511657,
+    "inscritos": 49300,
+    "outlier": 17.487809330628803,
+    "duracao": 101,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=3xtbEAZgXAY",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "1YyGi733GlE",
+    "titulo": "Todos Os Tipos De Barulhos No Carro Explicados (Parte 1)",
+    "canal": "Auto Explicado",
+    "views": 740526,
+    "idade": 183.85347296195602,
+    "vpd": 4027.8053390551604,
+    "inscritos": 36600,
+    "outlier": 20.23295081967213,
+    "duracao": 1030,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=1YyGi733GlE",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "ruidos del auto"
+    ]
+   },
+   {
+    "id": "err1Wzs3rgs",
+    "titulo": "Do you know about these hidden car features? #car #automobile #america",
+    "canal": "CarBestie",
+    "views": 525384,
+    "idade": 167.15804472121528,
+    "vpd": 3143.0374821399164,
+    "inscritos": 294000,
+    "outlier": 1.7870204081632652,
+    "duracao": 61,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=err1Wzs3rgs",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "funciones del auto que no conocías"
+    ]
+   },
+   {
+    "id": "ejBeudYiuK4",
+    "titulo": "La Checklist Más Importante Antes De Viajar En Carro ✅🚗",
+    "canal": "Auto Aprende",
+    "views": 395854,
+    "idade": 216.64491972121527,
+    "vpd": 1827.2018587345412,
+    "inscritos": 51900,
+    "outlier": 7.627244701348747,
+    "duracao": 54,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=ejBeudYiuK4",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "revisar el auto antes de viajar"
+    ]
+   },
+   {
+    "id": "9lsQWDnOrt4",
+    "titulo": "5 Things Your Car Salesman Should NEVER Know About You",
+    "canal": "The Car Guy Chronicles With Zac",
+    "views": 359991,
+    "idade": 92.93677157306713,
+    "vpd": 3873.504468755665,
+    "inscritos": 77800,
+    "outlier": 4.627133676092545,
+    "duracao": 626,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=9lsQWDnOrt4",
+    "paises": [
+     "US"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "things your car is trying to tell you"
+    ]
+   },
+   {
+    "id": "xDJ_lg_la5E",
+    "titulo": "10 FUNCIONES Ocultas de la Llave de Tu Auto QUE NO CONOCÍAS (Trucos de expertos)",
+    "canal": "Lo Que Tu Auto Oculta",
+    "views": 183875,
+    "idade": 116.72851925825232,
+    "vpd": 1575.2362933105626,
+    "inscritos": 2430,
+    "outlier": 75.66872427983539,
+    "duracao": 544,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=xDJ_lg_la5E",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "funciones del auto que no conocías"
+    ]
+   },
+   {
+    "id": "fClPLiwZAdY",
+    "titulo": "Cosas que quizás no sabías en él y te auto Brasil #eliteautobrasil",
+    "canal": "Maicolcabra",
+    "views": 123544,
+    "idade": 243.1528595360301,
+    "vpd": 508.0919066127347,
+    "inscritos": 17000,
+    "outlier": 7.267294117647059,
+    "duracao": 80,
+    "short": true,
+    "url": "https://www.youtube.com/watch?v=fClPLiwZAdY",
+    "paises": [
+     "CL",
+     "CO"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "funciones del auto que no conocías"
+    ]
+   },
+   {
+    "id": "cgqf28btapA",
+    "titulo": "Former Car Dealer Exposes 7 Things Car Salesmen Secretly HATE You're Doing",
+    "canal": "Ray Voss Car Tips",
+    "views": 75483,
+    "idade": 224.07189888788193,
+    "vpd": 336.8695511335367,
+    "inscritos": 11700,
+    "outlier": 6.451538461538462,
+    "duracao": 929,
+    "short": false,
+    "url": "https://www.youtube.com/watch?v=cgqf28btapA",
+    "paises": [
+     "US"
+    ],
+    "janelas": [
+     "ano"
+    ],
+    "sementes": [
+     "things your car is trying to tell you"
+    ]
+   },
+   {
+    "id": "Jwa0KzfItDA",
+    "titulo": "Qué revisar antes de salir de viaje en coche",
+    "canal": "Bipi",
+    "views": 60458,
+    "idade": 350.1079868508449,
+    "vpd": 172.683864038088,
+    "inscritos": 1670,
+    "outlier": 36.202395209580835,
     "duracao": 70,
     "short": true,
-    "url": "https://www.youtube.com/watch?v=Ch1guZR19Ms",
+    "url": "https://www.youtube.com/watch?v=Jwa0KzfItDA",
     "paises": [
-     "IN"
+     "CL",
+     "CO"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "car maintenance you can do yourself"
+     "revisar el auto antes de viajar"
     ]
    },
    {
-    "id": "nfGUUhqi99M",
-    "titulo": "El truco perfecto para cambiar el filtro de aceite de tu carro 😱🚗",
-    "canal": "TheERICK Clips",
-    "views": 5751175,
-    "idade": 23.61281880945602,
-    "vpd": 243561.5606255733,
-    "inscritos": 1780000,
-    "outlier": 3.230997191011236,
-    "duracao": 68,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=nfGUUhqi99M",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "ano",
-     "mes"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "DQWCjw_bPgY",
-    "titulo": "El mejor regalo para sorprender a un fan de los coches 🎁🏎️",
-    "canal": "RC Torque 🏎️💨",
-    "views": 4734640,
-    "idade": 93.14299242056714,
-    "vpd": 50831.950713176055,
-    "inscritos": 42900,
-    "outlier": 110.36456876456876,
-    "duracao": 13,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=DQWCjw_bPgY",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "Bf4JDqXm0k0",
-    "titulo": "🚘😱 TRUCOS USADOS POR COYOTES PARA VENDER AUTOS PARTE 3 #auto #carros",
-    "canal": "AIRIZU MOTORS",
-    "views": 4053063,
-    "idade": 361.7843697353819,
-    "vpd": 11202.979838417317,
-    "inscritos": 307000,
-    "outlier": 13.202159609120521,
-    "duracao": 41,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=Bf4JDqXm0k0",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "-yLefTeMx5g",
-    "titulo": "El truco para estacionar un automóvil en un espacio donde parece prácticamente imposible entrar",
-    "canal": "@Andres alzate ",
-    "views": 2308176,
-    "idade": 8.55512205019676,
-    "vpd": 269800.475838555,
-    "inscritos": 1670000,
-    "outlier": 1.3821413173652695,
-    "duracao": 170,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=-yLefTeMx5g",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "rCUxQBB1_ZU",
-    "titulo": "El secreto de instructores para estacionar en reversa en 10 segundos #shorts",
-    "canal": "JJarM",
-    "views": 1609318,
-    "idade": 19.93035353167824,
-    "vpd": 80747.08747348984,
-    "inscritos": 350000,
-    "outlier": 4.598051428571429,
-    "duracao": 81,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=rCUxQBB1_ZU",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "trucos para el auto"
-    ]
-   },
-   {
-    "id": "r_jERVehorI",
-    "titulo": "Even The Best Drivers Make Mistakes The Front Wheel Dangled Off The Curb",
-    "canal": "Driving Real Show",
-    "views": 672815,
-    "idade": 348.28364056871527,
-    "vpd": 1931.8019040496843,
-    "inscritos": 426000,
-    "outlier": 1.5793779342723004,
-    "duracao": 2034,
+    "id": "9oBg9v6yuSA",
+    "titulo": "K53 Pre-Trip Inspection Step by Step | South African Driving Test",
+    "canal": "Ladies 1st Driving School",
+    "views": 13109,
+    "idade": 358.8257993508449,
+    "vpd": 36.53304757828343,
+    "inscritos": 642,
+    "outlier": 13.109,
+    "duracao": 227,
     "short": false,
-    "url": "https://www.youtube.com/watch?v=r_jERVehorI",
+    "url": "https://www.youtube.com/watch?v=9oBg9v6yuSA",
     "paises": [
-     "CA",
-     "IN"
+     "US"
     ],
     "janelas": [
      "ano"
     ],
     "sementes": [
-     "new driver mistakes"
-    ]
-   },
-   {
-    "id": "AiqtPDpJEIA",
-    "titulo": "Cómo Apagar la Luz Amarilla del Motor en 5 Segundos (Truco de Mecánico)",
-    "canal": "Tips De Mecanica",
-    "views": 577112,
-    "idade": 11.974913716863426,
-    "vpd": 48193.41614021768,
-    "inscritos": 151000,
-    "outlier": 3.821933774834437,
-    "duracao": 75,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=AiqtPDpJEIA",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "ano",
-     "mes"
-    ],
-    "sementes": [
-     "luces del tablero significado"
-    ]
-   },
-   {
-    "id": "qYaQMYznHiA",
-    "titulo": "This STUPID MISTAKE Will Destroy Your F-150's Automatic Transmission!",
-    "canal": "FordScope",
-    "views": 527885,
-    "idade": 228.13601325390044,
-    "vpd": 2313.9047293357344,
-    "inscritos": 62100,
-    "outlier": 8.500563607085347,
-    "duracao": 1087,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=qYaQMYznHiA",
-    "paises": [
-     "CA",
-     "IN"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "new driver mistakes"
-    ]
-   },
-   {
-    "id": "uDMdlfRtdGs",
-    "titulo": "15 Car Hacks NO ONE Believe Actually Work!",
-    "canal": "All Car Talk",
-    "views": 512330,
-    "idade": 177.90940445760415,
-    "vpd": 2879.7241020616666,
-    "inscritos": 196000,
-    "outlier": 2.6139285714285716,
-    "duracao": 1294,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=uDMdlfRtdGs",
-    "paises": [
-     "IN"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "car maintenance you can do yourself"
-    ]
-   },
-   {
-    "id": "Aw4mFXjCyGw",
-    "titulo": "✅ ¡Cómo APAGAR la Luz CHECK ENGINE sin Escáner! 🚗 Truco con la Llave que Pocos Conocen #automobile",
-    "canal": "GUILLODRIVER | Mecánica Trucos",
-    "views": 279881,
-    "idade": 43.65614056871527,
-    "vpd": 6411.033965759389,
-    "inscritos": 170000,
-    "outlier": 1.6463588235294118,
-    "duracao": 57,
-    "short": true,
-    "url": "https://www.youtube.com/watch?v=Aw4mFXjCyGw",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "ano"
-    ],
-    "sementes": [
-     "luces del tablero significado"
-    ]
-   },
-   {
-    "id": "9Jv5Z_GxmM8",
-    "titulo": "COMPROBANDO MITOS DE ELITE AUTO BRSSIL / #entertainment #parati #eliteautobrasil #mitos ",
-    "canal": "Stiven_Crack",
-    "views": 152499,
-    "idade": 22.414288716863425,
-    "vpd": 6803.651096243226,
-    "inscritos": 15100,
-    "outlier": 10.099271523178809,
-    "duracao": 385,
-    "short": false,
-    "url": "https://www.youtube.com/watch?v=9Jv5Z_GxmM8",
-    "paises": [
-     "AR"
-    ],
-    "janelas": [
-     "mes"
-    ],
-    "sementes": [
-     "mitos de autos"
+     "how to check your car before a trip"
     ]
    }
   ]
@@ -1250,6 +1231,13 @@
    "evento": "Volta às aulas",
    "ideias": "cadeirinha, transporte de crianças, trânsito na porta da escola",
    "ja_comecou": false
+  },
+  {
+   "inicio": "2027-02-06",
+   "fim": "2027-02-10",
+   "evento": "Carnaval",
+   "ideias": "viagem, lei seca, carro cheio, calibragem com peso",
+   "ja_comecou": false
   }
  ],
  "avisos": {},
@@ -1273,15 +1261,15 @@
    "pontos": 3.9
   },
   {
-   "id": "us:should i warm up my car",
-   "pais": "EUA",
-   "texto": "should i warm up my car",
-   "pontos": 3.9
-  },
-  {
    "id": "us:what does it mean when your car says engine power reduced",
    "pais": "EUA",
    "texto": "what does it mean when your car says engine power reduced",
+   "pontos": 3.8
+  },
+  {
+   "id": "us:should i warm up my car",
+   "pais": "EUA",
+   "texto": "should i warm up my car",
    "pontos": 3.8
   },
   {
@@ -1297,16 +1285,22 @@
    "pontos": 3.6
   },
   {
-   "id": "us:why does my car battery keep dying",
-   "pais": "EUA",
-   "texto": "why does my car battery keep dying",
-   "pontos": 3.2
-  },
-  {
    "id": "us:why does my car shake when i accelerate",
    "pais": "EUA",
    "texto": "why does my car shake when i accelerate",
+   "pontos": 3.2
+  },
+  {
+   "id": "us:why does my car battery keep dying",
+   "pais": "EUA",
+   "texto": "why does my car battery keep dying",
    "pontos": 3.1
+  },
+  {
+   "id": "us:how do i know if my car needs an alignment",
+   "pais": "EUA",
+   "texto": "how do i know if my car needs an alignment",
+   "pontos": 2.9
   },
   {
    "id": "us:what does it mean when your car smells like rotten eggs",
@@ -1315,22 +1309,28 @@
    "pontos": 2.9
   },
   {
-   "id": "us:how do i know if my car needs an alignment",
+   "id": "us:why does my car shake when i drive",
    "pais": "EUA",
-   "texto": "how do i know if my car needs an alignment",
-   "pontos": 2.7
+   "texto": "why does my car shake when i drive",
+   "pontos": 2.6
   },
   {
    "id": "mx:cada cuanto se cambia el aceite de una moto",
    "pais": "México",
    "texto": "cada cuánto se cambia el aceite de una moto",
-   "pontos": 3.9
+   "pontos": 3.8
   },
   {
    "id": "mx:se puede manejar con un solo ojo",
    "pais": "México",
    "texto": "se puede manejar con un solo ojo",
-   "pontos": 3.8
+   "pontos": 3.6
+  },
+  {
+   "id": "mx:por que mi carro no da marcha",
+   "pais": "México",
+   "texto": "por qué mi carro no da marcha",
+   "pontos": 3.5
   },
   {
    "id": "mx:por que mi carro no prende",
@@ -1351,34 +1351,28 @@
    "pontos": 3.4
   },
   {
-   "id": "mx:por que mi carro no da marcha",
-   "pais": "México",
-   "texto": "por qué mi carro no da marcha",
-   "pontos": 3.4
-  },
-  {
    "id": "mx:que pasa si mi carro se queda sin aceite",
    "pais": "México",
    "texto": "qué pasa si mi carro se queda sin aceite",
-   "pontos": 3.4
+   "pontos": 3.3
   },
   {
    "id": "mx:se puede manejar con el freno de mano puesto",
    "pais": "México",
    "texto": "se puede manejar con el freno de mano puesto",
-   "pontos": 2.8
+   "pontos": 3.1
   },
   {
-   "id": "mx:por que mi carro gasta mucha gasolina",
+   "id": "mx:se puede manejar con una llanta ponchada",
    "pais": "México",
-   "texto": "por qué mi carro gasta mucha gasolina",
+   "texto": "se puede manejar con una llanta ponchada",
+   "pontos": 2.9
+  },
+  {
+   "id": "mx:por que mi auto se acelera solo",
+   "pais": "México",
+   "texto": "por qué mi auto se acelera solo",
    "pontos": 2.7
-  },
-  {
-   "id": "mx:por que mi carro saca humo blanco",
-   "pais": "México",
-   "texto": "por qué mi carro saca humo blanco",
-   "pontos": 2.0
   }
  ]
 }
